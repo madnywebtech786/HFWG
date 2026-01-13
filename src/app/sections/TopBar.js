@@ -13,11 +13,11 @@ const TopBar = () => (
           hfwg2025@gmail.com
         </a>
         <a
-          href="tel:+15877003395"
+          href="tel:+18254544394"
           className="flex items-center  transition-colors"
         >
           <Phone className="h-4 w-4 mr-1" />
-          587-700-3395
+          825-454-4394
         </a>
       </div>
       <div className="hidden lg:flex space-x-4 mt-2 md:mt-0 ">
