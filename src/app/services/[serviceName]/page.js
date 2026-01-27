@@ -11,7 +11,7 @@ const serviceData = {
     title: "Staffing Services",
     image: "/images/Staffing.webp",
     description: `Staffing Services in Calgary
-At HFWG Support Care Services, we understand the urgent need for qualified,
+At HFWG Employment agency, we understand the urgent need for qualified,
 dependable staff. Whether you're a healthcare facility looking for last-minute shift
 coverage or a business in need of reliable labourers, our staffing solutions are
 tailored to meet your specific requirements. We vet and match candidates
@@ -65,7 +65,7 @@ LPNs serve as an essential bridge between patients and primary care teams. Our
 Calgary-based LPNs are experienced in providing basic nursing care under the
 supervision of RNs or physicians. They assist with treatments, patient hygiene,
 and day-to-day care needs.
-LPNs from HFWG Support Care Services bring professionalism and compassion to
+LPNs from HFWG Employment agency bring professionalism and compassion to
 each patient interaction. They are an ideal staffing choice for facilities and families
 needing dependable medical support without compromising on quality.`,
     keyPoints: [
@@ -157,7 +157,7 @@ independence.`,
     title: "Specialized Care Providers",
     image: "/images/Care-provider.webp",
     description: `Specialized Care Providers
-HFWG Support Care Services offers specialized care professionals trained to
+HFWG Employment agency offers specialized care professionals trained to
 assist individuals with complex medical or mental health needs. These caregivers are carefully matched with clients requiring dementia support, palliative care, or
 post-operative recovery.
 Our specialized providers work under clinical direction to deliver advanced care

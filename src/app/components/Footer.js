@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="flex flex-wrap justify-between gap-12 md:gap-6">
         <div className="max-w-80">
           <Image
-            src="/images/hfwgLogo.jpg"
+            src="/images/new-logo.png"
             width={300}
             height={300}
             alt="logo"

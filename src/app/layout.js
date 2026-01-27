@@ -17,26 +17,26 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: 'HFWG Support Care Services | Compassionate Care & Staffing in Calgary',
-    template: '%s | HFWG Support Care Services'
+    default: 'HFWG Employment agency | Compassionate Care & Staffing in Calgary',
+    template: '%s | HFWG Employment agency'
   },
-  description: 'HFWG Support Care Services connects compassionate healthcare support with top-tier staffing solutions in Calgary. Tailored, reliable, and dedicated service.',
+  description: 'HFWG Employment agency connects compassionate healthcare support with top-tier staffing solutions in Calgary. Tailored, reliable, and dedicated service.',
   keywords: [
     'HFWG Support Care', 'Calgary care services', 'healthcare staffing', 'general labour',
     'home care aide', 'registered nurse Calgary', 'LPN Calgary', 'CNA Calgary', 'PSW Calgary'
   ],
-  authors: [{ name: 'HFWG Support Care Services', url: 'https://hfwg-support-care.example.com' }],
+  authors: [{ name: 'HFWG Employment agency', url: 'https://hfwg-support-care.example.com' }],
   openGraph: {
-    title: 'HFWG Support Care Services | Calgary’s #1 Care & Staffing',
+    title: 'HFWG Employment agency | Calgary’s #1 Care & Staffing',
     description: 'Connecting compassionate care & top-tier talent in Calgary. Customized healthcare support and staffing with integrity and dedication.',
     url: 'https://hfwg-support-care.example.com',
-    siteName: 'HFWG Support Care Services',
+    siteName: 'HFWG Employment agency',
     images: [
       {
         url: '/images/social-preview.png',
         width: 1200,
         height: 630,
-        alt: 'HFWG Support Care Services'
+        alt: 'HFWG Employment agency'
       }
     ],
     locale: 'en_CA',
@@ -44,7 +44,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'HFWG Support Care Services | Calgary’s #1 Care & Staffing',
+    title: 'HFWG Employment agency | Calgary’s #1 Care & Staffing',
     description: 'Connecting compassionate care & top-tier talent in Calgary. Customized healthcare support and staffing with integrity and dedication.',
     creator: '@HFWGSupportCare',
     images: ['/images/social-preview.png']

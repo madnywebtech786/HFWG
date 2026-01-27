@@ -33,7 +33,7 @@ export default function AboutSection() {
             Talent and Opportunity
           </h2>
           <p className="text-gray-500">
-            At HFWG Support Care Services, we specialize in connecting
+            At HFWG Employment agency, we specialize in connecting
             compassionate care with those who need it most and linking skilled
             job seekers with employers who value reliability and dedication.
             Whether you're seeking healthcare support or staffing solutions, our

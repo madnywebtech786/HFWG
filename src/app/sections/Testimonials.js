@@ -65,7 +65,7 @@ export default function Testimonials() {
       name: "Care Facility Manager",
       location: "Calgary",
       quote:
-        "HFWG Support Care Services is our go-to for temporary staffing. They are responsive, flexible, and the staff they send is top-notch.",
+        "HFWG Employment agency is our go-to for temporary staffing. They are responsive, flexible, and the staff they send is top-notch.",
     },
     {
       name: "Harpreet K.",

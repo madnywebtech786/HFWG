@@ -21,7 +21,7 @@ export default function FAQsSection() {
         "Yes, all staff members undergo background checks, credential verification, and thorough screening to ensure quality and reliability.",
     },
     {
-      question: "Can I apply to work with HFWG Support Care Services?",
+      question: "Can I apply to work with HFWG Employment agency?",
       answer:
         "Absolutely! Visit our “Eligibility Check & Application” section to see if you qualify, submit your form, and upload your documents.",
     },

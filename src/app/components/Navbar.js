@@ -70,7 +70,7 @@ export default function Navbar() {
       >
         {/* Logo */}
         <Image
-          src="/images/hfwgLogo.jpg"
+          src="/images/new-logo.png"
           width={112}
           height={60}
           alt="main logo"
